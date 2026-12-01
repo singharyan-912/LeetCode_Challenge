@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0494-target-sum) |
 | [0523-continuous-subarray-sum](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0523-continuous-subarray-sum) |
+| [0542-01-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0542-01-matrix) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0695-max-area-of-island](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0695-max-area-of-island) |
 | [0713-subarray-product-less-than-k](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0713-subarray-product-less-than-k) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0516-longest-palindromic-subsequence) |
+| [0542-01-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0542-01-matrix) |
 | [0576-out-of-boundary-paths](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0576-out-of-boundary-paths) |
 | [0583-delete-operation-for-two-strings](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0583-delete-operation-for-two-strings) |
 | [0639-decode-ways-ii](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0639-decode-ways-ii) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0240-search-a-2d-matrix-ii) |
 | [0463-island-perimeter](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0695-max-area-of-island) |
 | [0867-transpose-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0867-transpose-matrix) |
 | [0931-minimum-falling-path-sum](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0931-minimum-falling-path-sum) |
@@ -294,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0695-max-area-of-island) |
