@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0322-coin-change) |
 | [0368-largest-divisible-subset](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0368-largest-divisible-subset) |
 | [0376-wiggle-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0376-wiggle-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0416-partition-equal-subset-sum) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0174-dungeon-game) |
 | [0213-house-robber-ii](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0322-coin-change) |
 | [0368-largest-divisible-subset](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0368-largest-divisible-subset) |
 | [0376-wiggle-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0376-wiggle-subsequence) |
 | [0392-is-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0392-is-subsequence) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
@@ -325,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0207-course-schedule) |
+| [0322-coin-change](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0404-sum-of-left-leaves) |
 | [0417-pacific-atlantic-water-flow](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0463-island-perimeter) |
@@ -504,4 +508,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/3411-maximum-subarray-with-equal-products) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
