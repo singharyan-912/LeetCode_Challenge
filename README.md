@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1882-process-tasks-using-servers) |
 | [1905-count-sub-islands](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1905-count-sub-islands) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2256-minimum-average-difference](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/2256-minimum-average-difference) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2574-left-and-right-sum-differences](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/2574-left-and-right-sum-differences) |
 | [2643-row-with-maximum-ones](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/2643-row-with-maximum-ones) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1732-find-the-highest-altitude](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1732-find-the-highest-altitude) |
+| [2256-minimum-average-difference](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/2574-left-and-right-sum-differences) |
 ## Dynamic Programming
 |  |
