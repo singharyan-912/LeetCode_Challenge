@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0322-coin-change) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0368-largest-divisible-subset](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0368-largest-divisible-subset) |
 | [0376-wiggle-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0376-wiggle-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0416-partition-equal-subset-sum) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0322-coin-change) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0368-largest-divisible-subset](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0368-largest-divisible-subset) |
 | [0376-wiggle-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0376-wiggle-subsequence) |
 | [0392-is-subsequence](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0392-is-subsequence) |
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0240-search-a-2d-matrix-ii) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0542-01-matrix) |
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0207-course-schedule) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0404-sum-of-left-leaves](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0404-sum-of-left-leaves) |
 | [0417-pacific-atlantic-water-flow](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0463-island-perimeter) |
@@ -357,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0207-course-schedule) |
 | [0322-coin-change](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0322-coin-change) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0404-sum-of-left-leaves](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0404-sum-of-left-leaves) |
 | [0417-pacific-atlantic-water-flow](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0463-island-perimeter) |
@@ -443,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0070-climbing-stairs) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0509-fibonacci-number](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0509-fibonacci-number) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Minimax
@@ -465,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0207-course-schedule) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0547-number-of-provinces](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -474,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0207-course-schedule) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Stack
@@ -533,6 +541,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0207-course-schedule) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Enumeration
 |  |
