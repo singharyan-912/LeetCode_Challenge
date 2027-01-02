@@ -364,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0662-maximum-width-of-binary-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0684-redundant-connection](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0841-keys-and-rooms) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0662-maximum-width-of-binary-tree) |
+| [0684-redundant-connection](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0841-keys-and-rooms) |
@@ -421,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0695-max-area-of-island) |
 | [1020-number-of-enclaves](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1254-number-of-closed-islands) |
@@ -505,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0207-course-schedule) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0547-number-of-provinces](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0684-redundant-connection) |
 | [0841-keys-and-rooms](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/singharyan-912/LeetCode_Challenge/tree/master/1971-find-if-path-exists-in-graph) |
